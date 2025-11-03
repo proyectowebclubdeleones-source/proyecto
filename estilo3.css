@@ -1,0 +1,332 @@
+  ul{
+    text-align: right;
+}
+
+
+
+
+
+
+.menu {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-width: 2000px;
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+  text-align: left;
+
+    
+}
+
+ 
+
+.menu li a{
+    text-decoration: none;
+    color: rgb(31, 31, 32);
+    padding: 7px;
+    display: block;
+    text-align: right;
+    font-family: "Lexend", sans-serif;
+    transition:0.5s;
+  font-size: 16px;
+}
+
+
+.menu ul{
+    text-align: left;
+     height: 30px;
+}
+
+.menu li{
+display: inline-block;
+text-align: center;
+ 
+}
+
+.menu .navbar ul li a:hover{
+    color: rgba(197, 80, 143, 0.701);
+    transform: scale(0.75);
+}
+
+
+h1{
+    font-family: "Lexend", sans-serif;
+
+    font-size: 45px;
+  
+ text-align: left;
+ text-indent: 89px;
+margin-top: 50px;
+
+  background: linear-gradient(to right,
+    #ffffffaf 0%,       /* color fuerte al inicio */
+    #ffffff 20%,      /* transición suave */
+    #ffffff 40%,      /* color final muy pronto */
+    #ffffff 100%);    /* resto del texto blanco */
+    
+
+
+
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+h2{
+    font-family:    "Lexend", sans-serif;
+    font-size: 33px;
+    color: rgb(255, 255, 255);
+ text-align: left;
+ text-indent: 89px;
+margin-top: 40px;
+}
+
+
+
+.hola{
+border: 12px;
+}
+
+
+.div2{
+ 
+background: rgba(255,255,255,0);
+
+  list-style: none;
+    padding: 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+  
+h1 .marg{
+  font-family: 'Arial Narrow Bold', sans-serif;
+ 
+}
+
+.header{
+    background-image: url(proyectos.png);
+box-shadow: -5px 36px 33px -3px rgba(142,94,132,0.39);
+-webkit-box-shadow: -5px 36px 33px -3px rgba(142,94,132,0.39);
+-moz-box-shadow: -5px 36px 33px -3px rgba(142,94,132,0.39);
+
+background-position: center center;
+     background-repeat: no-repeat;
+    background-size: cover;
+   
+    
+     padding: 0%;
+     margin: auto;
+    
+min-height: 510px;
+ width: 90%;
+ height: auto;
+  max-height: auto; /* Ajustá según tu diseño */
+  object-fit: cover;
+
+
+  
+}
+
+
+body{
+background-image: url(Iridescent\ Y2K\ Metallic\ Liquid\ Wavy\ Letters\ Positive\ Quote\ Phone\ Wallpaper.png);
+background-repeat: no-repeat;
+background-size: cover;
+
+  background-position: center;  /* centra la imagen */
+
+
+}
+
+.diver{
+
+
+  font-family: 'TuFuentePreferida', sans-serif;
+
+    font-size: 10px;
+    color: rgb(0, 0, 0);
+ text-align: left;
+ text-indent: 89px;
+margin-top: 15px; 
+
+ width: 90%;
+ 
+
+  min-height: 1000px; /* Ajustá según tu contenido */
+  height: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  
+
+    
+    
+     padding: 0%;
+     margin: auto;
+
+background:  rgb(255, 255, 255);
+margin-top: 20px;
+
+}
+
+.pastilla {
+  background: linear-gradient(to right,#ffea9f, #c85d88,#b5319d); /* degradado suave */
+  padding: 6px 16px; /* más espacio horizontal que vertical */
+  border-radius: 999px; /* forma completamente redonda en extremos */
+  display: inline-block; /* permite que el fondo se ajuste al contenido */
+  color: #ffffff;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap; /* evita que se corte en dos líneas */
+}
+
+
+
+
+
+
+
+
+
+
+.conten{
+
+display: grid;
+grid-template-areas: "divv divvv divvvv";
+gap: 20px;
+
+
+
+
+
+  
+
+     width: 89%;
+    
+     margin: auto;
+    
+    
+
+top: 900px;
+
+
+
+ max-height: auto; 
+
+  
+     
+     margin: auto;
+  
+ 
+
+  height: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  
+ 
+
+
+
+
+}
+
+
+
+
+
+.titulo-animado {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 2.2rem;
+  text-align: center;
+  background: linear-gradient(270deg, #fff8d7e9,#fff67b, #e79a3c);
+  background-size: 600% 600%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  animation: moverDegradado 8s ease infinite;
+}
+
+
+@keyframes moverDegradado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+
+
+
+
+
+
+
+
+.contened{
+
+display: grid;
+grid-template-areas: "div6 div7";
+gap: 20px;
+
+
+
+
+
+  
+
+     width: 89%;
+    
+     margin: auto;
+    
+    
+
+top: 900px;
+
+
+
+ max-height: auto; 
+
+  
+     
+     margin: auto;
+  
+ 
+
+  height: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  
+ 
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+margin-top: 20px;
+ background:#ffffff; padding: 20px; text-align: center; font-style: italic;
+
+}

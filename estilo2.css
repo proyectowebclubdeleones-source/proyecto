@@ -1,0 +1,227 @@
+  ul{
+    text-align: right;
+}
+
+
+
+
+
+
+.menu {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-width: 2000px;
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+  text-align: left;
+
+    
+}
+
+ 
+
+.menu li a{
+    text-decoration: none;
+    color: rgb(31, 31, 32);
+    padding: 7px;
+    display: block;
+    text-align: right;
+    font-family: "Lexend", sans-serif;
+    transition:0.5s;
+  font-size: 16px;
+}
+
+
+.menu ul{
+    text-align: left;
+     height: 30px;
+}
+
+.menu li{
+display: inline-block;
+text-align: center;
+ 
+}
+
+.menu .navbar ul li a:hover{
+    color: rgba(197, 80, 143, 0.701);
+    transform: scale(0.75);
+}
+
+
+h1{
+    font-family: "Lexend", sans-serif;
+
+    font-size: 45px;
+  
+ text-align: left;
+ text-indent: 89px;
+margin-top: 50px;
+
+  background: linear-gradient(to right,
+    #ffffffaf 0%,       /* color fuerte al inicio */
+    #ffffff 20%,      /* transición suave */
+    #ffffff 40%,      /* color final muy pronto */
+    #ffffff 100%);    /* resto del texto blanco */
+    
+
+
+
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+
+.subtitulo {
+  display: block;
+  font-size: 44px;
+  margin-top: 5px;
+  background: linear-gradient(to right,
+    #ffffff33 0%,       /* color fuerte al inicio */
+    #ffffff 20%,      /* transición suave */
+    #ffffff 40%,      /* color final muy pronto */
+    #ffffff 100%);    /* resto del texto blanco */
+    
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+
+h2{
+    font-family:    "Lexend", sans-serif;
+    font-size: 33px;
+    color: rgb(255, 255, 255);
+ text-align: left;
+ text-indent: 89px;
+margin-top: 40px;
+}
+
+
+
+.hola{
+border: 12px;
+}
+
+
+.div2{
+ 
+background: rgba(255,255,255,0);
+
+  list-style: none;
+    padding: 0;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+  
+h1 .marg{
+  font-family: 'Arial Narrow Bold', sans-serif;
+ 
+}
+
+.header{
+    background-image: url(20251022_094716_0000.png);
+box-shadow: -5px 36px 33px -3px rgba(142,94,132,0.39);
+-webkit-box-shadow: -5px 36px 33px -3px rgba(142,94,132,0.39);
+-moz-box-shadow: -5px 36px 33px -3px rgba(142,94,132,0.39);
+
+background-position: center center;
+     background-repeat: no-repeat;
+    background-size: cover;
+   
+    
+     padding: 0%;
+     margin: auto;
+    
+min-height: 510px;
+ width: 90%;
+ height: auto;
+  max-height: auto; /* Ajustá según tu diseño */
+  object-fit: cover;
+
+
+  
+}
+
+
+body{
+background-image: url(walle.png);
+background-size: cover;
+
+  background-position: center;  /* centra la imagen */
+
+
+}
+
+.diver{
+
+
+  font-family: 'TuFuentePreferida', sans-serif;
+
+    font-size: 10px;
+    color: rgb(0, 0, 0);
+ text-align: left;
+ text-indent: 89px;
+margin-top: 15px; 
+
+ width: 90%;
+ 
+
+  min-height: 1000px; /* Ajustá según tu contenido */
+  height: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  
+
+    
+    
+     padding: 0%;
+     margin: auto;
+
+background: #f1d1c45e;
+margin-top: 20px;
+
+}
+
+.pastilla {
+  background: linear-gradient(to right,#975057, #c8785d); /* degradado suave */
+  padding: 6px 16px; /* más espacio horizontal que vertical */
+  border-radius: 999px; /* forma completamente redonda en extremos */
+  display: inline-block; /* permite que el fondo se ajuste al contenido */
+  color: #ffffff;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap; /* evita que se corte en dos líneas */
+}
+
+.contenedor {
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.5em 1em;
+  background: #ffffff;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  color: #4d1b1b;
+}
+
+
+
+
+.footer{
+margin-top: 20px;
+ background:#E7E2DD; padding: 20px; text-align: center; font-style: italic;
+
+}
